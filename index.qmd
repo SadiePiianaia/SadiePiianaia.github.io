@@ -15,7 +15,7 @@ about:
       href: sadie.piianaia@student.chaminade.edu
 ---
 
-# This is header 1
+# Welcome to my portfolio!
 
 ## this is header 2
 
